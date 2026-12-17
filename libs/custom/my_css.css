@@ -447,10 +447,10 @@ figure.side-by-side figcaption {
 /* Active publication tab: teal top rule */
 ul.tab-nav li .active.button { box-shadow: inset 0 2px 0 var(--accent); }
 
-/* Vitae timeline: academic (right) in teal, industry (left) in rust */
+/* Vitae timeline: academic (right) in teal, industry (left) in citrus gold */
 .direction-r .flag:before { border-color: var(--pal-teal); }
-.direction-l .flag:before { border-color: var(--pal-rust); }
+.direction-l .flag:before { border-color: var(--pal-gold); }
 .direction-r .time-wrapper { color: var(--pal-teal); }
-.direction-l .time-wrapper { color: var(--pal-rust); }
+.direction-l .time-wrapper { color: #B07F0E; }   /* darker gold: readable on the light background */
 [data-theme="dark"] .direction-r .time-wrapper { color: #6CC3D5; }
-[data-theme="dark"] .direction-l .time-wrapper { color: #D08E6F; }
+[data-theme="dark"] .direction-l .time-wrapper { color: var(--pal-gold); }
