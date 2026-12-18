@@ -384,7 +384,7 @@ figure.side-by-side figcaption {
   --pbtn-tint: 14%;
 }
 [data-theme="dark"] { --pbtn-text: #ece4dc; --pbtn-tint: 24%; }
-.paper .button.pbtn {
+.paper .button.pbtn, .talk .button.pbtn {
   --c: var(--pal-tan);
   color: var(--pbtn-text);
   border: 1px solid var(--c);
@@ -392,7 +392,8 @@ figure.side-by-side figcaption {
   border-radius: 4px;
   transition: background-color .15s ease, color .15s ease;
 }
-.paper .button.pbtn:hover, .paper .button.pbtn:focus {
+.paper .button.pbtn:hover, .paper .button.pbtn:focus,
+.talk .button.pbtn:hover, .talk .button.pbtn:focus {
   color: #fff;
   background: var(--c);
   border-color: var(--c);
@@ -454,3 +455,49 @@ ul.tab-nav li .active.button { box-shadow: inset 0 2px 0 var(--accent); }
 .direction-l .time-wrapper { color: #B07F0E; }   /* darker gold: readable on the light background */
 [data-theme="dark"] .direction-r .time-wrapper { color: #6CC3D5; }
 [data-theme="dark"] .direction-l .time-wrapper { color: var(--pal-gold); }
+
+/* ============ Talks ============ */
+.talk-list { list-style-type: none; padding: 2px; margin-bottom: 1rem; }
+.talk-list > li.talk { margin-bottom: 1.4rem; }
+.talk-title { font-weight: 600; margin-bottom: .2rem; }
+.talk-events { list-style-type: none; margin: 0 0 0 1.2rem; }
+.talk-events li { display: grid; grid-template-columns: 5.6em 1fr; margin-bottom: .1rem; }
+.talk-date { font-variant-numeric: tabular-nums; color: var(--text-muted); }
+.talk-note {
+  display: inline-block; font-size: 1.1rem; line-height: 1.6; letter-spacing: .04rem;
+  text-transform: uppercase; padding: 0 .55em; border-radius: 999px;
+  color: #fff; background: var(--pal-coral);
+}
+.talk .button {
+  display: inline-block; height: 22px; line-height: 22px; padding: 0 12px;
+  margin: 0 0 0 .3rem; font-size: 1.1rem; font-weight: 400; text-transform: none; letter-spacing: .05rem;
+}
+
+/* ============ Group ============ */
+.group-subhead {
+  margin: 1.2rem 0 .3rem; font-size: 1.3rem; font-weight: 600;
+  letter-spacing: .08rem; text-transform: uppercase; color: var(--text-muted);
+}
+.group-list { margin-bottom: 1rem; }
+.group-list li { margin-bottom: .4rem; }
+
+/* ============ Profile links (header and footer) ============ */
+.social-link { color: inherit; text-decoration: none; margin-right: .3em; }
+.social-link:hover, .social-link:focus { color: var(--link); }
+.social-link .x-logo { width: .85em; height: .85em; fill: currentColor; vertical-align: -0.08em; }
+.main-description .social-link .x-logo { width: 19px; height: 19px; margin-top: 5px; vertical-align: -2px; }
+
+/* ============ Publications: year headers + filter ============ */
+.pub-year {
+  margin: 2.2rem 0 .8rem; padding-bottom: .2rem;
+  font-size: 1.4rem; font-weight: 600; letter-spacing: .12rem;
+  color: var(--accent); border-bottom: 1px solid var(--border);
+}
+.tab-pane .pub-year:first-child { margin-top: .4rem; }
+.pub-filter { display: flex; align-items: center; gap: 1rem; margin: .5rem 0 1.2rem; }
+.pub-filter input {
+  flex: 1; max-width: 46rem; margin: 0; height: 34px;
+  background: var(--card-bg); color: var(--text); border: 1px solid var(--border);
+}
+.pub-filter input:focus { border-color: var(--accent); }
+.pub-filter-count { color: var(--text-muted); font-size: 1.3rem; }
